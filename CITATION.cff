@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite this version when using the research software."
+type: software
+title: "Stagflation Bounds"
+version: "1.0.0"
+date-released: 2026-12-13
+authors:
+  - family-names: "Yüzbaşı"
+    given-names: "Bahadır"
+  - family-names: "Temiz"
+    given-names: "Mehmet"
+repository-code: "https://github.com/byuzbasi/spf-stagflation-bounds"
+url: "https://byuzbasi.github.io/spf-stagflation-bounds/"
+license: GPL-3.0-only
+abstract: "Python replication code for the working paper When Do Separate Forecasts Reveal a Change in Stagflation Risk? The original documentation and original research outputs have a separate CC BY 4.0 licence. ECB data are subject to ECB terms."

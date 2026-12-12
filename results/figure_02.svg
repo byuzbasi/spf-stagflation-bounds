@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 452" font-family="Arial,sans-serif"><title>02   How much dependence drift removes a strict rise?</title><rect width="980" height="452" fill="#fff"/><text x="34.00" y="49.00" font-size="26" text-anchor="start" fill="#142f39">02   How much dependence drift removes a strict rise?</text><text x="34.00" y="86.00" font-size="16" text-anchor="start" fill="#50686e">Lower endpoint of the mean change (percentage points)</text>
+<text x="92.00" y="130.00" font-size="18" text-anchor="start" fill="#142f39">2008Q2 → 2008Q3   ·   Precision</text>
+<text x="78.00" y="304.23" font-size="14" text-anchor="end" fill="#142f39">-0.04</text>
+<line x1="92.00" y1="299.23" x2="462.00" y2="299.23" stroke="#d5e0df" stroke-width="1"/>
+<text x="78.00" y="262.69" font-size="14" text-anchor="end" fill="#142f39">-0.02</text>
+<line x1="92.00" y1="257.69" x2="462.00" y2="257.69" stroke="#d5e0df" stroke-width="1"/>
+<text x="78.00" y="221.15" font-size="14" text-anchor="end" fill="#142f39">0</text>
+<line x1="92.00" y1="216.15" x2="462.00" y2="216.15" stroke="#50686e" stroke-width="1"/>
+<text x="78.00" y="179.62" font-size="14" text-anchor="end" fill="#142f39">0.02</text>
+<line x1="92.00" y1="174.62" x2="462.00" y2="174.62" stroke="#d5e0df" stroke-width="1"/>
+<line x1="92.00" y1="320.00" x2="462.00" y2="320.00" stroke="#d5e0df" stroke-width="1"/>
+<line x1="208.48" y1="216.15" x2="208.48" y2="320.00" stroke="#ad421d" stroke-width="1"/>
+<text x="92.00" y="346.00" font-size="14" text-anchor="middle" fill="#142f39">0</text>
+<text x="184.50" y="346.00" font-size="14" text-anchor="middle" fill="#142f39">0.025</text>
+<text x="277.00" y="346.00" font-size="14" text-anchor="middle" fill="#142f39">0.05</text>
+<text x="369.50" y="346.00" font-size="14" text-anchor="middle" fill="#142f39">0.075</text>
+<text x="462.00" y="346.00" font-size="14" text-anchor="middle" fill="#142f39">0.1</text>
+<line x1="92.00" y1="172.02" x2="462.00" y2="312.21" stroke="#00766f" stroke-width="4"/>
+<circle cx="208.48" cy="216.15" r="6" fill="#ad421d"/>
+<text x="218.48" y="206.15" font-size="16" text-anchor="start" fill="#ad421d">0.031481</text>
+<text x="556.00" y="130.00" font-size="18" text-anchor="start" fill="#142f39">2022Q4 → 2023Q1   ·   Uniform</text>
+<text x="542.00" y="310.44" font-size="14" text-anchor="end" fill="#142f39">-0.3</text>
+<line x1="556.00" y1="305.44" x2="926.00" y2="305.44" stroke="#d5e0df" stroke-width="1"/>
+<text x="542.00" y="283.13" font-size="14" text-anchor="end" fill="#142f39">0</text>
+<line x1="556.00" y1="278.13" x2="926.00" y2="278.13" stroke="#50686e" stroke-width="1"/>
+<text x="542.00" y="255.83" font-size="14" text-anchor="end" fill="#142f39">0.3</text>
+<line x1="556.00" y1="250.83" x2="926.00" y2="250.83" stroke="#d5e0df" stroke-width="1"/>
+<text x="542.00" y="228.53" font-size="14" text-anchor="end" fill="#142f39">0.6</text>
+<line x1="556.00" y1="223.53" x2="926.00" y2="223.53" stroke="#d5e0df" stroke-width="1"/>
+<text x="542.00" y="201.22" font-size="14" text-anchor="end" fill="#142f39">0.9</text>
+<line x1="556.00" y1="196.22" x2="926.00" y2="196.22" stroke="#d5e0df" stroke-width="1"/>
+<text x="542.00" y="173.92" font-size="14" text-anchor="end" fill="#142f39">1.2</text>
+<line x1="556.00" y1="168.92" x2="926.00" y2="168.92" stroke="#d5e0df" stroke-width="1"/>
+<line x1="556.00" y1="320.00" x2="926.00" y2="320.00" stroke="#d5e0df" stroke-width="1"/>
+<line x1="787.25" y1="278.13" x2="787.25" y2="320.00" stroke="#ad421d" stroke-width="1"/>
+<text x="556.00" y="346.00" font-size="14" text-anchor="middle" fill="#142f39">0</text>
+<text x="648.50" y="346.00" font-size="14" text-anchor="middle" fill="#142f39">5</text>
+<text x="741.00" y="346.00" font-size="14" text-anchor="middle" fill="#142f39">10</text>
+<text x="833.50" y="346.00" font-size="14" text-anchor="middle" fill="#142f39">15</text>
+<text x="926.00" y="346.00" font-size="14" text-anchor="middle" fill="#142f39">20</text>
+<line x1="556.00" y1="170.58" x2="583.75" y2="203.67" stroke="#00766f" stroke-width="4"/>
+<line x1="583.75" y1="203.67" x2="593.00" y2="210.57" stroke="#00766f" stroke-width="4"/>
+<line x1="593.00" y1="210.57" x2="602.25" y2="217.46" stroke="#00766f" stroke-width="4"/>
+<line x1="602.25" y1="217.46" x2="639.25" y2="234.01" stroke="#00766f" stroke-width="4"/>
+<line x1="639.25" y1="234.01" x2="648.50" y2="236.77" stroke="#00766f" stroke-width="4"/>
+<line x1="648.50" y1="236.77" x2="842.75" y2="294.68" stroke="#00766f" stroke-width="4"/>
+<line x1="842.75" y1="294.68" x2="916.75" y2="305.71" stroke="#00766f" stroke-width="4"/>
+<line x1="916.75" y1="305.71" x2="926.00" y2="305.71" stroke="#00766f" stroke-width="4"/>
+<circle cx="787.25" cy="278.13" r="6" fill="#ad421d"/>
+<text x="797.25" y="268.13" font-size="16" text-anchor="start" fill="#ad421d">12.5</text>
+<text x="490.00" y="389.00" font-size="16" text-anchor="middle" fill="#142f39">Maximum change in dependence (percentage points)   ·   Dots mark the first allowance admitting zero.</text><text x="34.00" y="427.00" font-size="14" text-anchor="start" fill="#50686e">Source · ECB SPF, author calculations. Selected survey transitions.</text></svg>

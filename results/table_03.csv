@@ -1,0 +1,7 @@
+drop14,rule,free_width,fixed_width,narrower,free_strict,fixed_strict
+0,exact,6.37,3.55,109,5,6
+0,digits,8.98,6.69,108,3,4
+0,half,9.47,7.41,108,2,3
+1,exact,6.33,3.51,109,5,7
+1,digits,8.92,6.63,108,3,4
+1,half,9.42,7.36,108,3,3

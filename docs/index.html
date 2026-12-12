@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Explore how separate inflation and growth forecasts bound changes in euro area stagflation risk. An independent analysis of 112 ECB survey rounds.">
+<title>Stagflation Bounds · What can separate forecasts tell us?</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body id="overview">
+<a href="#explorer" class="skip">Skip to explorer</a>
+<header><div class="wrap top">
+<a href="#overview" class="brand"><svg width="43" height="41" viewBox="0 0 46 42" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" aria-hidden="true"><path d="M5 9H28M5 5v8m23-8v8M18 33h23m-23-4v8m23-8v8"/><path d="M11 21h24m-24-4v8m24-8v8" stroke="#c45a30"/></svg><span>Stagflation Bounds</span></a>
+<nav aria-label="Main"><a href="#overview">Overview</a><a href="#explorer">Explorer</a><a href="#methods">Methods</a><a href="#replication">Replication</a></nav>
+<button class="outline export" data-file="transitions.csv" aria-label="Download all comparisons as CSV"><span class="wide">Download data</span><span class="small">Data</span> <span aria-hidden="true">↓</span></button>
+</div></header>
+<noscript>This explorer needs JavaScript. The results folder contains every table in CSV format.</noscript>
+<main>
+<div class="wrap hero">
+<div class="intro">
+<div class="eyebrow">ECB Survey of Professional Forecasters</div>
+<h1>Did <em>stagflation<br>risk</em> rise?</h1>
+<p class="lead" id="lead">For 2023, euro area forecasters put more weight on inflation of at least 3% alongside growth below 1%. In autumn 2022, the mean risk rose by <strong>more than 15 percentage points</strong> across all 18 comparisons.</p>
+<div class="actions"><a href="#explorer" class="primary" id="explore">Explore the evidence <span aria-hidden="true">↓</span></a><a href="#methods" class="under">How it works</a></div>
+</div>
+<section class="feature" aria-label="Autumn 2022 comparison">
+<div class="featurehead"><div class="eyebrow">2022 Q3 → Q4</div><span>Target year 2023</span></div>
+<h2>Change in mean risk</h2>
+<p>Annual inflation ≥ 3% &nbsp;·&nbsp; Choose a growth threshold</p>
+<div class="tabs" role="group" aria-label="Annual real GDP growth">
+<button aria-pressed="true" data-growth="1">Growth &lt; 1%</button><button aria-pressed="false" data-growth="0">Contraction &lt; 0%</button>
+</div>
+<div id="heroRanges" aria-live="polite"></div>
+<p class="micro">Percentage points (pp) · Free dependence · ±0.5 pp per bin</p>
+<div class="verdict" id="heroNote" aria-live="polite"></div>
+</section>
+</div>
+<div class="wrap stats" aria-label="Sample overview">
+<div><b>112</b><span>Survey rounds<br>1999 Q1 – 2026 Q4</span></div>
+<div><b>111</b><span>Adjacent<br>comparisons</span></div>
+<div><b>4,442</b><span>Matched pairs<br>with exact totals</span></div>
+<div><b>9</b><span>Definitions of<br>stagflation</span></div>
+</div>
+<section class="wrap section" id="explorer">
+<div class="eyebrow">01 &nbsp; / &nbsp; Interactive explorer</div>
+<div class="titleline"><h2>Explore the evidence</h2><button class="outline" id="reset">↺ &nbsp; Reset example</button></div>
+<p>Follow the same survey codes across two rounds, keeping the target year fixed. Choose a cell to change the economic definition.</p>
+<div class="work">
+<div class="settings">
+<label for="period">Survey rounds</label>
+<div class="chooser"><button id="prev" aria-label="Previous comparison">←</button><select id="period"></select><button id="next" aria-label="Next comparison">→</button></div>
+<div class="quick"><button data-t="2008Q2">2008</button><button data-t="2022Q2">Summer 2022</button><button data-t="2022Q3">Autumn 2022</button></div>
+<div class="fields">
+<label>Matched panel<select id="panel"><option value="exact">Exact totals</option><option value="valid">In tolerance</option><option value="reported" selected>Four reports</option></select></label>
+<label>Bin allowance<select id="rule"><option value="exact">As reported</option><option value="digits">By precision</option><option value="half" selected>Uniform ±0.5 pp</option></select></label>
+<label>Dependence<select id="state"><option value="free">Free to change</option><option value="fixed">Fixed per code</option></select></label>
+<label class="tick"><input type="checkbox" id="drop" checked> Exclude code 14</label>
+</div>
+<p class="muted" id="sample"></p>
+<a class="under" href="#methods">Read about the assumptions</a>
+</div>
+<div class="result">
+<div class="readout" aria-live="polite" aria-atomic="true">
+<div class="eyebrow" id="target"></div>
+<h3 id="range"></h3>
+<div id="plot"></div>
+<p id="meaning"></p>
+<div class="flags" id="flags"></div>
+</div>
+<div class="gridhead"><h3>Lower bounds by definition</h3><span>pp</span></div>
+<table class="matrix"><caption>Annual HICP inflation by real GDP growth</caption>
+<thead><tr><th scope="col">Inflation</th><th scope="col">GDP &lt; 0%</th><th scope="col">GDP &lt; 0.5%</th><th scope="col">GDP &lt; 1%</th></tr></thead><tbody id="cells"></tbody></table>
+<p class="muted" id="common"></p>
+</div>
+</div>
+<div class="history">
+<div><h3>All 111 comparisons</h3><p id="frequency"></p></div>
+<button class="outline" id="row">Selected row ↓</button>
+<div class="timeline"><div id="timeline"></div><input id="slider" type="range" min="0" max="110" step="1" aria-label="Select a survey comparison on the timeline"></div>
+<div class="legend"><span>1999 Q1</span><span>Select a line or use the arrow keys. Orange marks the selection.</span><span>2026 Q3</span></div>
+<p id="drift"></p><a id="example" class="under" href="#explorer">Explore the 2008 dependence example ↑</a>
+</div>
+<p class="caution">These ranges describe feasible changes in average beliefs. They carry no confidence level. Adjacent comparisons share surveys and respondents. The highlighted episodes were selected after inspecting the results and support no causal inference.</p>
+</section>
+<section class="tint" id="methods"><div class="wrap section">
+<div class="eyebrow">02 &nbsp; / &nbsp; Methods</div>
+<h2>Two forecasts, one missing link</h2>
+<p>The ECB asks forecasters about inflation and real GDP growth separately. How often they expect both events to occur together remains unknown. The two distributions can still rule out some changes in risk.</p>
+<div class="methods">
+<article><h3>Match the forecasts</h3><p>Use the calendar year after the first survey year. Match the same anonymous code and target across both rounds. The main sample has four histograms that each sum to exactly 100%. A code may represent different staff over time.</p></article>
+<article><h3>Bound the change</h3><p>With 70% probability of high inflation and 60% of weak growth, the overlap can lie anywhere from 30% to 60%. Apply this logic within each response, compare rounds, then average across codes. The illustration uses hypothetical probabilities.</p></article>
+<article><h3>Vary the assumptions</h3><p>Free dependence permits a new relationship each round. Fixed dependence holds each code’s copula constant at the same percentile ranks. A positive lower bound means every admissible change in the mean is positive.</p></article>
+</div>
+<p class="takeaway">Holding each code’s dependence fixed narrows the mean range in <strong>108 of 111</strong> comparisons. Yet it settles the direction in just <strong>one more</strong> comparison, from three to four. This uses exact totals, precision-based rounding and all codes at the 3% and 1% thresholds.</p>
+<details><summary>How do rounding and survey bins matter?</summary><p>“As reported” keeps each mass unchanged. “By precision” allows half a unit of the last decimal place used in the most precise bin of each histogram. “Uniform” allows ±0.5 pp. All bins stay within 0–100 and sum to 100. An empty bin in an exact histogram starts at zero. From 2024 Q4, inflation bins straddling a cutoff may put their mass on either side.</p></details>
+<details><summary>What do the larger panels and code 14 change?</summary><p>“Four reports” requires an entry in each histogram. “In tolerance” also requires entries within 0–100 and sums within a strict 0.0000001 pp of 100. For each additional pair outside the exact panel, allow any revision from −100 to +100 pp. These are outer bounds. Excluding code 14 removes that anonymous code wherever present. Each panel describes its own group.</p></details>
+<details><summary>How should I read the decision thresholds?</summary><p>The 5 and 10 pp cutoffs illustrate how big a rise the survey requires. They are research choices. Decisions use strict inequalities and unrounded values. Critical drift is the first maximum change in joint probability at the same ranks that allows the initial strict direction to fail. The 18 comparisons combine three panels, three rounding rules and two code selections under free dependence.</p></details>
+</div></section>
+<section class="wrap section" id="replication">
+<div class="eyebrow">03 &nbsp; / &nbsp; Replication</div>
+<h2>From survey to results</h2>
+<p>Independent calculations from the <a href="https://www.ecb.europa.eu/stats/ecb_surveys/survey_of_professional_forecasters/html/all_data.en.html">ECB Survey of Professional Forecasters</a>. Download the aggregate tables and figure coordinates below. All probabilities and revisions use percentage points.</p>
+<p class="muted">Bahadır Yüzbaşı and Mehmet Temiz · Version 1.0.0 · <a href="https://github.com/byuzbasi/spf-stagflation-bounds">Python code and instructions</a> · <a href="https://github.com/byuzbasi/spf-stagflation-bounds/blob/main/LICENSING.md">GPL-3.0-only and CC BY 4.0</a></p>
+<div class="sources" id="tableList"></div>
+<details><summary>Check the paper against the data</summary><p><em>When Do Separate Forecasts Reveal a Change in Stagflation Risk?</em> is a working paper. The paper has yet to undergo peer review. The code checks the source fingerprint, the 4,442 retained pairs, the full set of 17,982 result rows and the 999 comparisons across definitions. The data dictionary maps every exhibit to its inputs. Figure files redraw the original coordinates.</p></details>
+<div class="run">
+<div><h3>Reproduce locally</h3><p>Use the accompanying Python archive from its root folder. The first command checks the included results offline. Fetch downloads the <a href="https://www.ecb.europa.eu/stats/prices/indic/forecast/shared/files/SPF_individual_forecasts_by_round.zip">ECB ZIP</a> and checks its fingerprint before saving. A changed vintage stops the process.</p></div>
+<pre><code>python3 replicate.py check
+python3 replicate.py fetch
+python3 replicate.py verify</code></pre>
+</div>
+<p class="muted">Survey vintage through 2026 Q4 · <a href="https://www.ecb.europa.eu/services/disclaimer/html/index.en.html">ECB terms of use</a> · <button class="link" data-file="checksums.sha256">Result checksums ↓</button></p>
+</section>
+</main>
+<footer><div class="wrap"><span>Stagflation Bounds &nbsp; / &nbsp; Working paper &nbsp; · &nbsp; <a href="https://github.com/byuzbasi/spf-stagflation-bounds">GitHub</a></span><a href="#overview">Back to top ↑</a></div></footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body></html>

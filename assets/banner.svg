@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 226" width="1080" height="226" role="img" aria-labelledby="title desc">
+<title id="title">Stagflation Bounds</title><desc id="desc">A decorative mark of three intervals beside the project title.</desc>
+<rect width="1080" height="226" rx="18" fill="#103b41"/>
+<g transform="translate(62 46) scale(3.15)" fill="none" stroke="#9bedd1" stroke-width="3.3" stroke-linecap="round">
+<path d="M5 9H28M5 5v8m23-8v8M18 33h23m-23-4v8m23-8v8"/>
+<path d="M11 21h24m-24-4v8m24-8v8" stroke="#ffb37c"/></g>
+<text x="260" y="116" fill="#fffdf4" font-size="72" font-family="Georgia,serif">Stagflation Bounds</text>
+<text x="264" y="162" fill="#cbece2" font-family="Arial,sans-serif" font-size="23" letter-spacing=".9">Euro area survey evidence   /   1999 Q1 – 2026 Q4</text></svg>

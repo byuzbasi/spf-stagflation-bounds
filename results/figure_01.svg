@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 452" font-family="Arial,sans-serif"><title>01   Mean revisions and the independence benchmark</title><rect width="980" height="452" fill="#fff"/><text x="34.00" y="49.00" font-size="26" text-anchor="start" fill="#142f39">01   Mean revisions and the independence benchmark</text><text x="34.00" y="96.00" font-size="16" text-anchor="start" fill="#142f39">Survey rounds</text>
+<text x="244.00" y="96.00" font-size="16" text-anchor="middle" fill="#142f39">Target</text>
+<text x="342.00" y="96.00" font-size="16" text-anchor="start" fill="#142f39">Mean change in joint risk (percentage points)</text>
+<line x1="311.00" y1="116.00" x2="311.00" y2="300.00" stroke="#d5e0df" stroke-width="1"/>
+<text x="311.00" y="329.00" font-size="15" text-anchor="middle" fill="#142f39">-20</text>
+<line x1="454.00" y1="116.00" x2="454.00" y2="300.00" stroke="#50686e" stroke-width="1"/>
+<text x="454.00" y="329.00" font-size="15" text-anchor="middle" fill="#142f39">0</text>
+<line x1="597.00" y1="116.00" x2="597.00" y2="300.00" stroke="#d5e0df" stroke-width="1"/>
+<text x="597.00" y="329.00" font-size="15" text-anchor="middle" fill="#142f39">20</text>
+<line x1="740.00" y1="116.00" x2="740.00" y2="300.00" stroke="#d5e0df" stroke-width="1"/>
+<text x="740.00" y="329.00" font-size="15" text-anchor="middle" fill="#142f39">40</text>
+<line x1="883.00" y1="116.00" x2="883.00" y2="300.00" stroke="#d5e0df" stroke-width="1"/>
+<text x="883.00" y="329.00" font-size="15" text-anchor="middle" fill="#142f39">60</text>
+<text x="34.00" y="149.00" font-size="16" text-anchor="start" fill="#142f39">2008Q2 → 2008Q3</text>
+<text x="244.00" y="149.00" font-size="16" text-anchor="middle" fill="#142f39">2009</text>
+<line x1="426.04" y1="144.00" x2="561.28" y2="144.00" stroke="#00766f" stroke-width="5"/>
+<line x1="426.04" y1="135.00" x2="426.04" y2="153.00" stroke="#00766f" stroke-width="3"/>
+<line x1="561.28" y1="135.00" x2="561.28" y2="153.00" stroke="#00766f" stroke-width="3"/>
+<circle cx="489.32" cy="144" r="7" stroke="white" stroke-width="2" fill="#ad421d"/>
+<text x="34.00" y="213.00" font-size="16" text-anchor="start" fill="#142f39">2022Q3 → 2022Q4</text>
+<text x="244.00" y="213.00" font-size="16" text-anchor="middle" fill="#142f39">2023</text>
+<line x1="772.67" y1="208.00" x2="924.07" y2="208.00" stroke="#00766f" stroke-width="5"/>
+<line x1="772.67" y1="199.00" x2="772.67" y2="217.00" stroke="#00766f" stroke-width="3"/>
+<line x1="924.07" y1="199.00" x2="924.07" y2="217.00" stroke="#00766f" stroke-width="3"/>
+<circle cx="846.31" cy="208" r="7" stroke="white" stroke-width="2" fill="#ad421d"/>
+<text x="34.00" y="277.00" font-size="16" text-anchor="start" fill="#142f39">2023Q1 → 2023Q2</text>
+<text x="244.00" y="277.00" font-size="16" text-anchor="middle" fill="#142f39">2024</text>
+<line x1="312.39" y1="272.00" x2="587.63" y2="272.00" stroke="#00766f" stroke-width="5"/>
+<line x1="312.39" y1="263.00" x2="312.39" y2="281.00" stroke="#00766f" stroke-width="3"/>
+<line x1="587.63" y1="263.00" x2="587.63" y2="281.00" stroke="#00766f" stroke-width="3"/>
+<circle cx="454.74" cy="272" r="7" stroke="white" stroke-width="2" fill="#ad421d"/>
+<line x1="34.00" y1="379.00" x2="68.00" y2="379.00" stroke="#00766f" stroke-width="5"/>
+<text x="82.00" y="384.00" font-size="16" text-anchor="start" fill="#142f39">Free dependence, precision allowance</text>
+<text x="504.00" y="384.00" font-size="16" text-anchor="start" fill="#ad421d">●   Independence, reported masses</text><text x="34.00" y="427.00" font-size="14" text-anchor="start" fill="#50686e">Source · ECB SPF, author calculations. Selected survey transitions.</text></svg>

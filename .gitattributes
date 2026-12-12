@@ -1,0 +1,4 @@
+* text=auto eol=lf
+results/*.csv -text
+results/*.svg -text
+docs/data.js -text
