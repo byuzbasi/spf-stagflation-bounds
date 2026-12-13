@@ -7,8 +7,6 @@ date-released: 2026-12-13
 authors:
   - family-names: "Yüzbaşı"
     given-names: "Bahadır"
-  - family-names: "Temiz"
-    given-names: "Mehmet"
 repository-code: "https://github.com/byuzbasi/spf-stagflation-bounds"
 url: "https://byuzbasi.github.io/spf-stagflation-bounds/"
 license: GPL-3.0-only

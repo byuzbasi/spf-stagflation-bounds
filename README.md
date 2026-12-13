@@ -2,7 +2,8 @@
 
 # When Do Separate Forecasts Reveal a Change in Stagflation Risk?
 
-**Bahadır Yüzbaşı and Mehmet Temiz**  
+**Bahadır Yüzbaşı**
+
 Working paper · Research software 1.0.0 · 13 December 2026
 
 [Open the interactive explorer](https://byuzbasi.github.io/spf-stagflation-bounds/) · [Download the code](https://github.com/byuzbasi/spf-stagflation-bounds/archive/refs/heads/main.zip) · [Citation](CITATION.cff) · [Licensing](LICENSING.md)
@@ -84,4 +85,4 @@ The ascending growth thresholds 0, 0.5 and 1 return minimum lower bounds of −0
 
 Source of survey data: European Central Bank, [Survey of Professional Forecasters](https://www.ecb.europa.eu/stats/ecb_surveys/survey_of_professional_forecasters/html/all_data.en.html), quarterly individual forecasts through 2026 Q4. Matching, event definitions, bounds, tables and plots are independent transformations. See [data provenance](data/README.md) and [ECB terms](https://www.ecb.europa.eu/services/disclaimer/html/index.en.html). The archive includes aggregate results only. Future updates to the source link may require a preserved vintage.
 
-Yüzbaşı, B. and Temiz, M. (2026). *Stagflation Bounds* (version 1.0.0) [Computer software]. [GitHub](https://github.com/byuzbasi/spf-stagflation-bounds). The paper is a working draft and has yet to undergo peer review. The code is licensed under GPL-3.0-only. Original documentation and original research outputs are licensed under CC BY 4.0. [Licensing details](LICENSING.md) distinguish these materials from ECB data. See [version notes](CHANGELOG.md) and [contribution guidance](CONTRIBUTING.md).
+Yüzbaşı, B. (2026). *Stagflation Bounds* (version 1.0.0) [Computer software]. [GitHub](https://github.com/byuzbasi/spf-stagflation-bounds). The paper is a working draft and has yet to undergo peer review. The code is licensed under GPL-3.0-only. Original documentation and original research outputs are licensed under CC BY 4.0. [Licensing details](LICENSING.md) distinguish these materials from ECB data. See [version notes](CHANGELOG.md) and [contribution guidance](CONTRIBUTING.md).
